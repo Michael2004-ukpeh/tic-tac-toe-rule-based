@@ -1,0 +1,13 @@
+[project]
+name = "tic-tac-toe"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Ukpeh Michael", email = "marcelukpeh@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[tool.uv]
+package = false
